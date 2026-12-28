@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Давыдов Сергей &mdash; Преподаватель IT и Методист</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=JetBrains+Mono:wght@400;600&family=Russo+One&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="cyber-bg"></div>
+<div class="scanbar"></div>
+
+<div class="boot" id="boot" hidden>
+  <div class="boot-inner">
+    <pre id="bootCode"></pre>
+    <div id="bootTerm"></div>
+    <div class="boot-btns" id="bootBtns" hidden>
+      <button class="b-green" id="btnGo">ЗАПУСК</button>
+      <button class="b-red" id="btnBack">ВЕРНУТЬСЯ</button>
+    </div>
+  </div>
+  <div class="boot-foot">NetOS ver. 3.14.15 | 65535 год</div>
+</div>
+
+<button class="skip-btn" id="skipBtn" hidden>⏭ Пропустить</button>
+
+<div id="page">
+  <button class="menu-btn" id="menuBtn">☰ Меню</button>
+  <div class="backdrop" id="backdrop"></div>
+  <nav class="drawer" id="drawer">
+    <div class="d-title">Навигация // Резюме</div>
+    <a href="#profile">Профиль</a>
+    <a href="#about">Обо мне</a>
+    <a href="#facts">Факты и контакты</a>
+    <a href="#mshp">Опыт: МШП</a>
+    <a href="#kb">Опыт: Код Будущего</a>
+    <a href="#teaching">Преподавание</a>
+    <a href="#mentor">Наставничество</a>
+    <a href="#achieve">Достижения</a>
+    <a href="#skills">Стек и навыки</a>
+    <!--<a href="#">Портфолио (в разработке)</a>-->
+    <a href="#personal">Увлечения</a>
+    <button class="d-theme" id="drawerThemeBtn">🌗 Сменить тему</button>
+    <div class="sys">SYS://RESUME.ONLINE <span class="dot"></span></div>
+  </nav>
+
+  <div class="layout">
+    <div class="controls">
+      <button class="btn" id="themeBtn">🌗 Сменить тему</button>
+      <a href="cv.pdf" class="btn">🖨 PDF</a>
+    </div>
+
+    <main>
+      <section id="profile">
+        <div class="card hero">
+          <div class="photo"><img src="assets/me.jpg" alt="Фотография меня"></div>
+          <div>
+            <h1>Давыдов Сергей Олегович</h1>
+            <div class="role">Преподаватель IT · Методист образовательных программ</div>
+            <div class="stats">
+              <span class="stat"><b>8 лет</b> в IT-образовании</span>
+              <span class="stat"><b>5</b> курсов с нуля</span>
+              <span class="stat"><b>~100</b> кандидатов отсмотрено</span>
+              <span class="stat"><b>5</b> преподавателей адаптировано</span>
+              <span class="stat"><b>10+</b> внеучебных стримов</span>
+            </div>
+          </div>
+          <div class="salary">от 120 000 ₽</div>
+        </div>
+      </section>
+
+      <section id="about">
+        <div class="card">
+          <h2 class="sec"><span class="sec-t">Обо мне</span></h2>
+          <p>Выстроить приятную и дружескую атмосферу и правильно подобрать актуализацию занятия &mdash; два ключа, которые открывают дверь под названием <strong>«классное занятие, хочу ещё»</strong>. «Было всё понятно, хочется узнать, что будет дальше» &mdash; вот что мотивирует меня в работе с учениками и коллегами.</p>
+          <p style="margin-top:10px">Своим ученикам говорю следующее: «Не бойся пробовать новое &mdash; это расширяет кругозор и помогает понять, что тебе по душе. И главное &mdash; <strong>не бойся ошибаться: кто не ошибается, тот не идёт вперёд</strong>. Я в тебя верю :)»</p>
+          <p style="margin-top:10px">В работе мне важно видеть результат своего труда: обратную связь, хорошие показатели и счастливых учеников и коллег. Преподавание понравилось мне ещё со школы, в дни самоуправления &mdash; никогда не забуду увлечённых лиц учеников 6–8 классов. А когда выпускники создают свои проекты, находят работу или просто пишут «спасибо за занятия» &mdash; это лучший итог.</p>
+        </div>
+      </section>
+
+      <section id="facts">
+        <div class="card">
+          <h2 class="sec"><span class="sec-t">Контакты</span></h2>
+          <div class="facts">
+            <div class="fact"><h4>Город и формат</h4><p>📍 Мытищи<br>🏠 Удалённо &mdash; да<br>🏢 Офис / гибрид (Москва и область) &mdash; обсуждаемо<br>🚫 Переезд &mdash; нет</p></div>
+            <div class="fact"><h4>Образование</h4><p>🎓 МФПУ «Синергия»<br>Бакалавр, «Информационные системы и технологии», 2024</p></div>
+            <div class="fact"><h4>Контакты</h4><p>📞 <a class="link" href="tel:+79777303850">+7 (977) 730-38-50</a><br>✉️ <a class="link" href="mailto:sodavydov@gmail.com">sodavydov@gmail.com</a><br>✈️ Telegram: <a class="link" href="#">@frostside</a></p></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="mshp">
+        <div class="card">
+          <h2 class="sec"><span class="sec-t">Опыт: МШП</span></h2>
+          <p style="margin-bottom:6px"><strong>Преподаватель и методист</strong> · АНО ДО «Московская школа программистов» · январь 2019 &mdash; настоящее время</p>
+          <h3 class="sub">Разработка курсов с нуля</h3>
+          <ul class="l">
+            <li><strong>«Web-дизайн» (Wix / Editor X), 5–6 классы, 1 семестр:</strong> тематический план; презентации с комментариями докладчика для преподавателя; задачи, разделённые по уровням сложности; учебники к каждому занятию со статьями, короткими скринкастами и презентациями для учеников.</li>
+            <li><strong>«HTML/CSS», 6–8 классы, 1–2 семестра:</strong> авторская иммерсивная история в киберпанк-стилистике с отсылками к реальным технологиям, багам и поп-культуре, положительными персонажами и злодеями, в которую погружаются ученики; презентации и учебники, оформленные под историю курса; задачи, отрабатывающие новый материал и поддерживающие знания прошлых занятий. Для групп, которые вёл лично, изготовил специальный костюм под историю курса.</li>
+            <li><strong>«Python для начинающих», предзаписанный курс:</strong> темплан; сценарий каждого занятия; запись занятия на камеру и скринкасты; наполнение (задачи, статьи, учебники); ТЗ для монтажа и графики.</li>
+            <li><strong>«Архитектура ПК» (1 семестр) и «Компьютерное железо» (2 семестра, продолжение):</strong> тематические планы; презентации с комментариями докладчика; задачи по уровням сложности; учебники к каждому занятию со статьями и презентациями для ученика.</li>
+          </ul>
+          <h3 class="sub">Комментирующий методист (внутренние курсы)</h3>
+          <ul class="l">
+            <li>Комментирование доработок занятий в курсах: Python, дискретная математика, анализ данных, веб-разработка, основы олимпиадной математики, основы медиаформатов.</li>
+            <li>Регулирование сложности занятия и подаваемого материала; предложения по улучшению формулировок и объяснений; исправление ошибок в тексте и оформлении презентаций.</li>
+          </ul>
+          <h3 class="sub">Курсы для внутреннего обучения преподавателей</h3>
+          <ul class="l">
+            <li><strong>Курс по HTML/CSS (разработчик):</strong> темплан; единый стиль оформления всех материалов; презентации; наполнение (задачи, статьи в учебниках); отслеживание результатов и проверка отправленных работ преподавателей с возвратом обратной связи.</li>
+            <li><strong>Курс по JavaScript (разработчик и комментирующий методист):</strong> темплан, стиль, презентации, наполнение; ревью занятий другого методиста; регулирование сложности; предложения по задачам &mdash; исправление, замена, создание с нуля.</li>
+          </ul>
+          <h3 class="sub">Прочее</h3>
+          <ul class="l">
+            <li>Участие в генерации идей для курсов: форматы занятий, виды деятельности, наполнение, темпланы, траектории курсов.</li>
+            <li>Проведение занятий в очных отделениях, в формате виртуального класса и вебинаров.</li>
+            <li>Мероприятия школы: фестивали, выпускные, родительские собрания (очно и онлайн), линейки летнего лагеря.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="kb">
+        <div class="card">
+          <h2 class="sec"><span class="sec-t">Опыт: Код Будущего</span></h2>
+          <p style="margin-bottom:6px"><strong>Преподаватель, методист и ведущий внеучебных активностей</strong> · государственный проект для учеников 8–11 классов, студентов СПО и первых курсов вузов · сезоны 2022/23, 2023/24, 2025/26</p>
+          <h3 class="sub">Преподавание</h3>
+          <ul class="l">
+            <li>Проведение занятий и подготовка к ним в формате живых вебинаров по направлениям <strong>Python</strong> и <strong>Fullstack (стек MEVN)</strong>.</li>
+            <li>Живые вебинары: удержание внимания аудитории, работа с чатом, разбор задач в реальном времени.</li>
+          </ul>
+          <h3 class="sub">Комментирующий методист</h3>
+          <ul class="l">
+            <li>Курсы проекта двух уровней сложности (базовый и продвинутый): <strong>Python</strong>, <strong>Fullstack-разработчик</strong>.
+            <li>Курс по <strong>анализу данных</strong>.
+            <li>Просмотр занятий, разработанных другим методистом; регулирование сложности и объёма материала; предложения по улучшению формулировок и объяснений; исправление ошибок в тексте и оформлении презентаций.</li>
+          </ul>
+          <h3 class="sub">Внеучебные активности</h3>
+          <ul class="l">
+            <li>Подготовка и проведение 10+ стримов: игровые стримы для учеников, форматы «Сто к одному» и «N вопросов преподавателю», новостные ролики.</li>
+            <li>Выпускные после курсов: трогательные ламповые стримы с подведением итогов и прощанием со школой, с показом всех участников процесса &mdash; операторов, преподавателей, ассистентов, выступление руководителей.</li>
+            <li>Результат атмосферы: ученики погружаются в предмет, делают мемы и стикерпаки с преподавателями, активно пишут в чатах и сами удивляются своему прогрессу за год курса.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="teaching">
+        <div class="card">
+          <h2 class="sec"><span class="sec-t">Преподавание</span></h2>
+          <ul class="l">
+            <li><strong>Аудитория:</strong> ученики 5–11 классов, студенты первых курсов университетов и колледжей.</li>
+            <li><strong>Форматы:</strong> очные занятия (группы до 20 учеников), виртуальный класс (группы 10–19 учеников в Zoom и аналогах), живые вебинары (группы до 500 учеников), предзаписанные курсы.</li>
+            <li><strong>Направления:</strong> Python; веб-разработка (HTML/CSS/JS, стек MEVN &mdash; MongoDB, Express, Vue.js, Node.js); анализ данных (Pandas, NumPy); базовая компьютерная подготовка; дискретная математика; базовые алгоритмы в интерактивной игровой среде; основы олимпиадной математики; основы медиаформатов.</li>
+            <li><strong>Принцип:</strong> дружелюбная атмосфера + точная актуализация материала в начале занятия как фундамент вовлечённости.</li>
+            <li><strong>Эмпатия:</strong> уважительно и с добротой отношусь к каждому ученику, стараясь помочь во всём, чем смогу.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="mentor">
+        <div class="card">
+          <h2 class="sec"><span class="sec-t">Наставничество и отбор преподавателей</span></h2>
+          <h3 class="sub">Отбор (комиссия)</h3>
+          <ul class="l">
+            <li>Просмотр открытых уроков кандидатов &mdash; отсмотрено около <strong>100 кандидатов</strong>.</li>
+            <li>Оценка манеры подачи материала, качества подготовки материалов к занятию, умения работать с волнением и сильных сторон, за которые можно зацепиться.</li>
+            <li>Выдача обратной связи кандидату с указанием сильных и слабых сторон; вынесение решения о переходе на следующий этап или отказе.</li>
+          </ul>
+          <h3 class="sub">Адаптация и сопровождение</h3>
+          <ul class="l">
+            <li>Провёл адаптацию <strong>5 преподавателей</strong>: знакомство с форматами проведения занятий и LMS компании, серии встреч для разбора проблем и поиска решений.</li>
+            <li>Педагогические посещения: отсмотр записей занятий, выявление сильных сторон и зон роста, связь с преподавателем и выдача обратной связи с ответами на вопросы и предложениями по доработке, создание отчёта руководителю педагогических посещений.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="achieve">
+        <div class="card">
+          <h2 class="sec"><span class="sec-t">Достижения</span></h2>
+          <ul class="l">
+            <li>Курсы по веб-дизайну и HTML/CSS получили стилевое оформление и практику иммерсивных историй для погружения учеников &mdash; <strong>подход распространился на другие курсы школы</strong>.</li>
+            <li>После этих курсов ученики стали создавать заметно более интересные и сильные проекты по сравнению с предыдущими методичками или их отсутствием.</li>
+            <li>Выпускники «Кода Будущего» создают личные и коммерческие проекты, находят работу, на которой приятно трудиться, и пишут, как знания пригодились им в жизни.</li>
+          </ul>
+        </div>
+      </section>
+
+      <section id="skills">
+        <div class="card">
+          <h2 class="sec"><span class="sec-t">Стек и навыки</span></h2>
+          <div class="chips">
+            <span class="chip">Python</span><span class="chip">MEVN (MongoDB, Express, Vue.js, Node.js)</span>
+            <span class="chip">HTML / CSS / JS</span><span class="chip">Pandas / NumPy</span>
+            <span class="chip">Wix / Editor X</span><span class="chip">Git & GitHub</span>
+            <span class="chip">Google Colab</span><span class="chip">VS Code / Wing IDE</span>
+            <span class="chip">Google Docs / Sheets / Slides</span><span class="chip">OBS Studio / Streamlabs</span>
+            <span class="chip">Clipchamp</span><span class="chip">Педагогический дизайн</span>
+            <span class="chip">Наставничество</span><span class="chip">Эмпатия и позитив</span>
+            <span class="chip">Внимание к деталям</span><span class="chip">Открытость новому</span>
+          </div>
+        </div>
+      </section>
+
+      <!--
+      <section id="portfolio">
+        <div class="card">
+          <h2 class="sec"><span class="sec-t">Пример выступлений на камеру</span></h2>
+          <p style="margin-bottom:10px">В качестве примеров моей работы на камеру подготовлены <strong>разборы олимпиадных задач</strong> &mdash; они демонстрируют подход к объяснению заданий, не затрагивая конфиденциальные рабочие материалы.</p>
+          
+          <div class="slider">
+            <div class="slider-track" id="sliderTrack">
+              <div class="slider-slide">
+                <iframe src="https://vk.ru/video_ext.php?oid=-277240&id=456239733" width="640" height="360" frameborder="0" allowfullscreen="1" style="background-color: #000" allow="autoplay; encrypted-media; fullscreen; picture-in-picture"></iframe>
+              </div>
+              <div class="slider-slide">
+                <iframe src="https://vk.ru/video_ext.php?oid=-277240&id=456239769&hash=1e09e89629d1122e" allowfullscreen="1" allow="autoplay; encrypted-media; fullscreen; picture-in-picture"></iframe>
+              </div>
+              <div class="slider-slide">
+                <iframe src="https://vk.ru/video_ext.php?oid=-277240&id=456239775&hash=8a8d850028bd0eab" allowfullscreen="1" allow="autoplay; encrypted-media; fullscreen; picture-in-picture"></iframe>
+              </div>
+              <div class="slider-slide">
+                <iframe src="https://vk.ru/video_ext.php?oid=-277240&id=456239778&hash=28074ccfde4dfec6" allowfullscreen="1" allow="autoplay; encrypted-media; fullscreen; picture-in-picture"></iframe>
+              </div>
+              <div class="slider-slide">
+                <iframe src="https://vk.ru/video_ext.php?oid=-277240&id=456239780&hash=f3a7711826f5978c" allowfullscreen="1" allow="autoplay; encrypted-media; fullscreen; picture-in-picture"></iframe>
+              </div>
+              <div class="slider-slide">
+                <iframe src="https://vk.ru/video_ext.php?oid=-277240&id=456239781&hash=d30c5a87eda38352" allowfullscreen="1" allow="autoplay; encrypted-media; fullscreen; picture-in-picture"></iframe>
+              </div>
+              <div class="slider-slide">
+                <iframe src="https://vk.ru/video_ext.php?oid=-277240&id=456239782&hash=5997eded15624f37" allowfullscreen="1" allow="autoplay; encrypted-media; fullscreen; picture-in-picture"></iframe>
+              </div>
+            </div>
+            <div class="slider-nav">
+              <button class="slider-btn" id="prevBtn">←</button>
+              <button class="slider-btn" id="nextBtn">→</button>
+            </div>
+          </div>
+        </div>
+      </section>
+      -->
+
+      <section id="personal">
+        <div class="card">
+          <h2 class="sec"><span class="sec-t">О себе: увлечения</span></h2>
+          <ul class="l">
+            <li>🎧 Иногда увлекаюсь написанием электронной музыки и созданием диджейских миксов.</li>
+            <li>📡 Слежу за новостями технологий.</li>
+            <li>🎲 Играю в настольные и компьютерные игры с друзьями.</li>
+            <li>🚲 Люблю покататься на велосипеде.</li>
+            <li>📷 Иногда удаётся запечатлеть на фото красивые пейзажи или места &mdash; а может, и просто хорошие кадры.</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer class="netfoot">NetOS ver. 3.14.15 | 65535 год</footer>
+  </div>
+</div>
+
+<script src="js/app.js" defer></script>
+</body>
+</html>
